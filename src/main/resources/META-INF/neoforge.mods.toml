@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="fishtrap"
+version="1.2.1"
+displayName="fishtramp"
+authors="Reinaldo Monge"
+description='''Trampas submarinas con semillas de trigo: normal de 6 espacios y diamante de 16 espacios al doble de velocidad.'''
+
+[[dependencies.fishtrap]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.172,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.fishtrap]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

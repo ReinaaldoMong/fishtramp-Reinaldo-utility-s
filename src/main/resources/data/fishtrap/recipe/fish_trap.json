@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": ["PSP", "LTL", "PSP"],
+  "key": {
+    "S": {"item": "minecraft:stick"},
+    "T": {"item": "minecraft:string"},
+    "P": {"tag": "minecraft:planks"},
+    "L": {"tag": "minecraft:logs"}
+  },
+  "result": {"id": "fishtrap:fish_trap", "count": 1}
+}

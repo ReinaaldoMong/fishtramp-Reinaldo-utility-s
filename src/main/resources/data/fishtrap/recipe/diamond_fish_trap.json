@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": ["D", "T", "C"],
+  "key": {
+    "D": {"item": "minecraft:diamond"},
+    "T": {"item": "fishtrap:fish_trap"},
+    "C": {"item": "minecraft:chest"}
+  },
+  "result": {"id": "fishtrap:diamond_fish_trap", "count": 1}
+}

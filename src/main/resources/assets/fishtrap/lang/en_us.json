@@ -1,0 +1,12 @@
+{
+  "block.fishtrap.fish_trap": "Fish Trap",
+  "message.fishtrap.underwater": "Place underwater, with another water block above it.",
+  "screen.fishtrap.bait": "Seeds",
+  "screen.fishtrap.loot": "Catch",
+  "screen.fishtrap.status.0": "Fishing...",
+  "screen.fishtrap.status.1": "Needs water above",
+  "screen.fishtrap.status.2": "Needs wheat seeds",
+  "screen.fishtrap.status.3": "Collect catch: no space",
+  "block.fishtrap.diamond_fish_trap": "Diamond Fish Trap",
+  "itemGroup.fishtrap.reinaldo_utilitys": "Reinaldo utility's"
+}

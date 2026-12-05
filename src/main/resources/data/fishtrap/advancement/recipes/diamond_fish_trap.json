@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_trap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items":[{"items":"fishtrap:fish_trap"}]}
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {"recipe":"fishtrap:diamond_fish_trap"}
+    }
+  },
+  "requirements": [["has_trap", "has_recipe"]],
+  "rewards": {"recipes":["fishtrap:diamond_fish_trap"]}
+}

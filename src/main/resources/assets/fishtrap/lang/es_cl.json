@@ -1,0 +1,12 @@
+{
+  "block.fishtrap.fish_trap": "Trampa de pesca",
+  "message.fishtrap.underwater": "Colócala bajo el agua, con otro bloque de agua encima.",
+  "screen.fishtrap.bait": "Semillas",
+  "screen.fishtrap.loot": "Botín",
+  "screen.fishtrap.status.0": "Pescando...",
+  "screen.fishtrap.status.1": "Falta agua encima",
+  "screen.fishtrap.status.2": "Faltan semillas de trigo",
+  "screen.fishtrap.status.3": "Retira botín: no hay espacio",
+  "block.fishtrap.diamond_fish_trap": "Trampa de diamante",
+  "itemGroup.fishtrap.reinaldo_utilitys": "Reinaldo utility's"
+}
