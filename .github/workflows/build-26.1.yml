@@ -1,0 +1,35 @@
+name: Build Minecraft 26.1
+on:
+  push:
+    branches: ['port/26.1-multiloader']
+  pull_request:
+    paths: ['mc26.1-source.zip', '.github/workflows/build-26.1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        loader: [fabric, forge, neoforge]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract port sources
+        run: unzip -q mc26.1-source.zip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.4.0'
+      - name: Build
+        run: gradle -p mc26.1/${{ matrix.loader }} build --stacktrace --console=plain
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reinaldo-utilitys-${{ matrix.loader }}-26.1
+          path: mc26.1/${{ matrix.loader }}/build/libs/*.jar
+          if-no-files-found: error
